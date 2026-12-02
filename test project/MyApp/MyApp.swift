@@ -7,3 +7,4 @@ import SwiftUI
         }
     }
 }
+New line of code
